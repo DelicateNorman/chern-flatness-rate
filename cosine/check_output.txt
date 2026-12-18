@@ -1,0 +1,17 @@
+python3 -B fourier.py
+N= 1: 7 Fourier values, 14 product tests, 3 residuals; -log|b|/N=1.762747174, corner/mass=0.083333333
+N= 2: 7 Fourier values, 14 product tests, 3 residuals; -log|b|/N=2.018090635, corner/mass=0.019182404
+N= 4: 7 Fourier values, 14 product tests, 3 residuals; -log|b|/N=2.167345585, corner/mass=0.00024836552
+N= 9: 7 Fourier values, 14 product tests, 3 residuals; -log|b|/N=2.257085494, corner/mass=3.2282281e-09
+N=16: 7 Fourier values, 14 product tests, 3 residuals; -log|b|/N=2.289676717, corner/mass=3.4981496e-16
+corner, norm, phase-sign and doubled-corner controls passed
+
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -B bands.py
+m=2 Gauss vs FFT 1.57e-14 corner 0.00024836552 expected 0.00024836552
+m=2 grid=8: errors 0.0024578 0.0024578; indices 1.00000000 1.00000000
+m=2 grid=13: errors 0.0024003 0.0024003; indices 1.00000000 1.00000000
+wrong orientation detected
+m=3 Gauss vs FFT 6.6e-17 corner 3.2282281e-09 expected 3.2282281e-09
+m=3 grid=8: errors 2.9755e-08 3.0003e-08; indices 1.00000000 1.00000000
+m=3 grid=13: errors 2.877e-08 2.877e-08; indices 1.00000000 1.00000000
+wrong orientation detected
