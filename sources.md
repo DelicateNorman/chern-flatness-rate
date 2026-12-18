@@ -1,0 +1,9 @@
+# Context and scope
+
+1. [Chen, Mazaheri, Seidel and Tang](https://arxiv.org/abs/1311.4956v2), especially Sections 4–5, exclude exactly flat, strictly local nontrivial Chern bands. [Read](https://arxiv.org/abs/1608.04696v3) discusses compact Wannier generators and algebraic obstructions. Zero error being impossible for each fixed model alone would not bound an infimum over unbounded orbital counts.
+2. [Lee, Arovas and Thomale](https://arxiv.org/abs/1511.03295v2) use complex momenta and imaginary gaps in band-flatness optimization. Their gap-to-width measure for a band is different from our simultaneous two-level error. [Kruchkov](https://arxiv.org/abs/2105.14672) studies wavefunction localization and flatness, including higher Chern numbers. Our Chern number stays one as the rank increases.
+3. [Kapit and Mueller](https://arxiv.org/abs/1005.3282v2) construct magnetic lattice models with Gaussian-decaying hopping for a lowest-Landau-level manifold. Here a quartic window gives a uniform approximation of both clusters, and the resulting model is strictly finite range.
+4. [Physics Commons PC-850](https://github.com/OpenRSI-Foundation/physics-commons/issues/18) concerns trace-condition excess for a two-band model in a small gap-ratio limit. We constrain the spectrum, not the integrated quantum metric.
+5. The photon application uses our [row-frame and curvature proof](https://github.com/DelicateNorman/dense-square-photon-cost/tree/102116fb571184f5285704d3873da68bb35bbb68/obstruction) for [#2902](https://github.com/OpenRSI-Foundation/physics-commons/issues/2902). Only that application needs these input results.
+
+These comparisons locate the question rather than establish priority. In (1) the lower-cluster dimension is unrestricted; in (2) it grows. We make no sharp-rate claim for fixed total dimension, fixed filling fraction, optimal flattening of one band alone, or optimal quantum geometry.

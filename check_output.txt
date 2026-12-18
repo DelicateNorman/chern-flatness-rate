@@ -1,0 +1,17 @@
+$ python3 -B contour.py
+quartic identity and photon constants: passed
+m=2, two contours agree: [0.0006968479031 +/- 2.13e-14] [2.006040061e-5 +/- 1.11e-15] [6.285527077e-6 +/- 2.42e-16]
+m=3, two contours agree: [9.381924876e-8 +/- 7.10e-19] [5.008214881e-10 +/- 4.11e-20] [6.760940160e-12 +/- 4.41e-22]
+m=4, two contours agree: [1.747509381e-13 +/- 1.41e-23] [3.247147341e-15 +/- 6.94e-26] [3.762191938e-20 +/- 7.80e-31]
+
+$ python3 -B curvature.py
+mass -1: degree=1.0000000, 4E=71.634540, Laplacian=71.634541, shifted=71.717594
+mass -3: degree=0.0000000, 4E=12.236625, Laplacian=12.236626, shifted=12.353911
+
+$ python3 -B spectrum.py
+m=2 grid=8: errors 0.002411 0.002411; indices 1.00000000 1.00000000
+m=2 grid=13: errors 0.002411 0.002411; indices 1.00000000 1.00000000
+wrong orientation detected
+m=3 grid=8: errors 2.8559e-07 2.8559e-07; indices 1.00000000 1.00000000
+m=3 grid=13: errors 2.8243e-07 2.8243e-07; indices 1.00000000 1.00000000
+wrong orientation detected
