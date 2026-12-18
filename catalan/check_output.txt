@@ -1,0 +1,29 @@
+$ python3 -B pair.py
+reflection False tangents 46 minimum [5.001196519184 +/- 3.99e-13]
+reflection True tangents 46 minimum [4.934947861260 +/- 1.41e-13]
+center [1.33820062077825 +/- 1.16e-15] both rates > 9/4
+
+$ python3 -B cells.py
+cells 50000 ordered cell pairs covered 2300029999
+integer lower over 100000000000000 : 493393676755803
+center upper over 100000000000000 : 133820063619776
+
+$ python3 -B reject.py
+removed r1, failed pair value [4.77502421691 +/- 2.86e-12]
+removed r46, failed pair value [3.92364480958 +/- 1.18e-12]
+removed r0, failed pair value [1.34811228327 +/- 4.25e-12]
+
+$ python3 -B finite.py
+zeros on positive axis: 271 intervals: 272
+center B: [1.064964546258021 +/- 3.81e-17]
+all tangent bounds > 0.005; real rate >= [2.11143572039373 +/- 1.22e-15]
+frequency rate: [2.10143572039373 +/- 1.22e-15]
+
+$ python3 -B integrals.py
+strip moment, gamma, eight gamma: 0.742453745421544 2.11568240645489 16.9254592516391
+slit masses and means agree at pi/7, pi/4 and pi/3
+argument and potential: 0.0 0.58312180806164
+argument and potential: 0.44068679350977 0.64708598461669
+argument and potential: 0.88137358701954 0.88137358701954
+argument and potential: 1.0 1.0
+argument and potential: 2.0 2.0
