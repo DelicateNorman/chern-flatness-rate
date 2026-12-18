@@ -1,0 +1,12 @@
+$ python3 -B upper.py
+slices 44 leaves 454 max depth 6
+all lower bounds exceed 10 pi/23 after charging both errors
+
+$ python3 -B lower.py
+leaves and deepest subdivision (23, 7)
+upper residual below 25 pi/57 throughout [0,1]
+
+$ python3 -B audit.py
+independent degree 8 check passed on 128 x intervals
+independent degree 20 check passed on 128 x intervals
+unshaped test and incorrect scale rejected at x=0
