@@ -1,0 +1,38 @@
+python3 -B identity.py
+square: -2*u**2*v**2 + u**2 + v**2 + 24 error: 0.00510257216821901802715925294109
+endpoint identity, contact derivative, scale and strict constants OK
+exit 0
+
+python3 -B contacts.py
+L minor, ranks L and K: 187861869527040000 15 12
+Matrix([[216, 96], [96, 108]]) [216, 14112]
+Matrix([[108, 72, -192], [72, 96, 96], [-192, 96, 1512]]) [108, 5184, 649728]
+All mixed entries with generators vanish; kernels and controls OK.
+exit 0
+
+python3 -B shift.py
+78 polarized pairs at 16 contacts: direct displaced second jets OK
+exit 0
+
+python3 -B controls.py
+rejected: spectral boxes unresolved at this depth
+RELAXED diagnostic only: 1328 boxes, degree 1
+RELAXED reflected diagnostic only: degree -1
+rejected: wrong Chern number: 0
+rejected: ray parallel to repeated direction
+rejected: strict spectral condition fails at a center
+rejected: denominator
+rejected: mesh too coarse for homotopy
+rejected: coefficients
+rejected: mesh or depth
+rejected: ray
+rejected: fields
+rejected: strict spectral condition fails at a center
+exit 0
+
+python3 -B verify.py boundary.json
+{"certified": false, "reason": "spectral boxes unresolved at this depth"}
+exit 1
+
+python3 -B render.py
+exit 0

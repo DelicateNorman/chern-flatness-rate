@@ -9,6 +9,10 @@ $$
 $$
 where $G$ is Catalan's constant. The exact rates remain open. See also the [earlier strip comparison](catalan/proof.pdf) and [reflected comparison](reflected/proof.pdf).
 
+## Fixed two-orbital problem
+
+Can symmetry breaking flatten a Chern pair? The [separate question and checker](unit/README.md) and [14-page proof](unit/proof.pdf) give an exact model of error $(49-20\sqrt6)/2$, a sharp inversion-symmetric theorem and unrestricted local optimality. The global question without symmetry remains open. This also improves the upper bound at rank one, without determining the asymptotic rates above.
+
 ## Original proposal and first estimates
 
 [15-page proof](proof.pdf) · [Checks and limits](checks.md) · [Output](check_output.txt) · [Research record](log.md) · [Timed tool excerpts](trace.jsonl)
