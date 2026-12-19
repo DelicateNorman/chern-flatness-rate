@@ -2,6 +2,15 @@
 
 Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal contributions (50% each): supervision and computing resources.
 
+**Latest estimates for [PC-90317](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90317).** The [gradient area bound](gradient/README.md) ([proof](gradient/proof.pdf)) and the [cosine product](cosine/proof.pdf) give
+$$
+ \frac{8G}{\pi}\le\liminf_k\frac{\log(1/\varepsilon_k)}{k}
+ \le\limsup_k\frac{\log(1/\varepsilon_k)}{k}\le2\sqrt2\,\pi
+$$
+where $G$ is Catalan's constant. The exact rates remain open. See also the [earlier strip comparison](catalan/proof.pdf) and [reflected comparison](reflected/proof.pdf).
+
+## Original proposal and first estimates
+
 [15-page proof](proof.pdf) · [Checks and limits](checks.md) · [Output](check_output.txt) · [Research record](log.md) · [Timed tool excerpts](trace.jsonl)
 
 For a square lattice with hopping at most one cell in each direction, let $\varepsilon_k$ be the best simultaneous uniform error about levels 0 and 1 with upper rank $k$ and upper Chern number one, allowing arbitrarily many finite orbitals. We ask for the two sharp exponential rates. The proposed bounds for review are

@@ -1,0 +1,31 @@
+identities.py
+two-by-two characteristic polynomial and gap identity verified
+diamond integral and missing-factor controls verified
+8.8857658763167324940
+0.028134884879909564674
+5.7273631388204513966e-12
+0.00019806190750589604154
+
+local.py
+['0'] 10 max relative residual 3.7031e-37 failures without the gap factor 0
+['.7', '.7', '0'] 10 max relative residual 3.3848e-36 failures without the gap factor 8
+['.99999', '.4', '0'] 10 max relative residual 2.6019e-27 failures without the gap factor 10
+['.2', '.1', '.1', '0'] 10 max relative residual 8.1836e-37 failures without the gap factor 4
+
+global_check.py
+48 1 1 Chern 1 1 gap, bound 0.447214 0.447214 sqrt det, lower 20.00262 11.2397
+48 1 1 Chern 1 1 gap, bound 0.446945 0.304761 sqrt det, lower 20.02007 7.65948
+48 1 -1 Chern -1 -1 gap, bound 0.447214 0.447214 sqrt det, lower 20.00262 11.2397
+48 1 -1 Chern -1 -1 gap, bound 0.446945 0.304761 sqrt det, lower 20.02007 7.65948
+48 1 2 Chern 2 2 gap, bound 0.447214 0.447214 sqrt det, lower 40.00524 22.47941
+48 1 2 Chern 2 2 gap, bound 0.44679 0.214749 sqrt det, lower 40.07231 10.79446
+48 3 1 Chern 0 0 gap, bound 0.27735 0.27735 sqrt det, lower 4.0589 0.0
+48 3 1 Chern 0 0 gap, bound 0.277273 0.130628 sqrt det, lower 4.06105 0.0
+80 1 1 Chern 1 1 gap, bound 0.447214 0.447214 sqrt det, lower 20.00262 11.2397
+80 1 1 Chern 1 1 gap, bound 0.446945 0.304761 sqrt det, lower 20.02007 7.65948
+80 1 -1 Chern -1 -1 gap, bound 0.447214 0.447214 sqrt det, lower 20.00262 11.2397
+80 1 -1 Chern -1 -1 gap, bound 0.446945 0.304761 sqrt det, lower 20.02007 7.65948
+80 1 2 Chern 2 2 gap, bound 0.447214 0.447214 sqrt det, lower 40.00524 22.47941
+80 1 2 Chern 2 2 gap, bound 0.44679 0.214749 sqrt det, lower 40.07231 10.79446
+80 3 1 Chern 0 0 gap, bound 0.27735 0.27735 sqrt det, lower 4.0589 0.0
+80 3 1 Chern 0 0 gap, bound 0.277273 0.130628 sqrt det, lower 4.06105 0.0
